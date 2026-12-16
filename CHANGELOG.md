@@ -14,6 +14,13 @@ no a versiones de OpenCode.
 
 ### Changed
 
+- `README.md`: la sección 7 pasa de «Cómo usar esta guía» a «Cómo empezar» y se convierte en puerta
+  de entrada: requisitos separados entre **consultar la guía** (sin instalar nada) y **practicar con
+  OpenCode** (Git y OpenCode Desktop como obligatorios; GitHub CLI, el CLI en `PATH` y Java/Spring
+  como opcionales), comando `git clone` con la URL pública real del repositorio (decisión explícita
+  del desarrollador: es información pública y el comando debe ser copiable), y enlaces al detalle en
+  `windows-11-setup.md` sin duplicar su contenido. Las secciones 1-6 y 8-9 y sus anclas quedan intactas.
+
 ### Fixed
 
 ---

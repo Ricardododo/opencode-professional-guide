@@ -136,13 +136,42 @@ Resumen (el detalle está en [CONTRIBUTING.md](CONTRIBUTING.md)):
 8. Mantener la documentación actualizable: fase, fecha y estado al inicio de cada documento.
 9. **Nunca** incluir credenciales, tokens ni secretos.
 
-## 7. Cómo usar esta guía
+## 7. Cómo empezar
 
-1. Lee este [README](README.md), luego [AGENTS.md](AGENTS.md) y [ROADMAP.md](ROADMAP.md).
-2. Comprueba el estado real en [CHANGELOG.md](CHANGELOG.md).
-3. Avanza por los documentos de `docs/` en orden numérico.
-4. Aplica cada concepto en tu propio proyecto antes de pasar al siguiente.
-5. Cuando trabajes con un agente de IA, asegúrate de que leyó [AGENTS.md](AGENTS.md).
+### 7.1 Requisitos previos
+
+**Solo para consultar la documentación:** no necesitas instalar nada. La guía es Markdown
+y se puede leer en cualquier navegador o editor.
+
+**Para seguir los ejercicios prácticos con OpenCode:**
+
+| Herramienta | Para qué | Clave | Detalle |
+| --- | --- | --- | --- |
+| Git | Clonar y gestionar el repositorio | **Obligatoria** | [`windows-11-setup.md`](docs/01-environment-setup/windows-11-setup.md) §1.1 |
+| OpenCode Desktop | Ejercicios con un agente de IA | **Obligatoria para practicar** | [`windows-11-setup.md`](docs/01-environment-setup/windows-11-setup.md) §2.2 |
+| GitHub CLI (`gh`) | Ejercicios de la fase v0.11 (Git y GitHub) | Opcional (según fase) | [`ROADMAP.md`](ROADMAP.md) |
+| CLI de OpenCode en `PATH` | Uso por consola | Opcional · ⬜ no disponible hoy | [`windows-11-setup.md`](docs/01-environment-setup/windows-11-setup.md) §2.4 |
+| Java y Spring Boot | Ejercicios de DevFlow (fases v1.x) | Opcional, futura | [`ROADMAP.md`](ROADMAP.md) |
+
+### 7.2 Primeros pasos
+
+1. Clona el repositorio (⬜ *no probado*: no hay salida archivada de este comando):
+
+   ```powershell
+   git clone https://github.com/Ricardododo/opencode-professional-guide.git
+   cd opencode-professional-guide
+   ```
+
+2. Abre la carpeta en OpenCode Desktop (detalle en [`windows-11-setup.md`](docs/01-environment-setup/windows-11-setup.md) §3).
+3. Lee en orden este [README](README.md), luego [AGENTS.md](AGENTS.md) y [ROADMAP.md](ROADMAP.md), y comprueba el estado real en [CHANGELOG.md](CHANGELOG.md).
+4. Avanza por los documentos de `docs/` en orden numérico y aplica cada concepto en los ejercicios prácticos de la guía y, cuando corresponda, en DevFlow.
+5. Cuando trabajes con un agente de IA, comprueba que el agente ha recibido y sigue las instrucciones de [AGENTS.md](AGENTS.md).
+
+### 7.3 Detalle del entorno
+
+> Las versiones exactas, los comandos con sus salidas reales y las limitaciones conocidas están en
+> [docs/01-environment-setup/windows-11-setup.md](docs/01-environment-setup/windows-11-setup.md).
+> Esta sección solo sirve de puerta de entrada: no duplica ese contenido.
 
 ## 8. Licencia
 
