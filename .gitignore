@@ -1,0 +1,94 @@
+# =====================================================================
+# .gitignore — opencode-professional-guide
+# Criterio: excluir solo artefactos locales, temporales o con secretos.
+# NO excluir documentación (*.md) ni configuraciones pensadas para compartir.
+# =====================================================================
+
+# ----- Sistemas operativos -----
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# ----- Archivos temporales -----
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+*.part
+*.partial
+
+# ----- Logs -----
+*.log
+logs/
+log/
+*.pid
+
+# ----- Salidas de compilación -----
+dist/
+build/
+out/
+target/
+bin/
+obj/
+*.dll
+*.pdb
+*.class
+*.o
+*.obj
+
+# ----- Dependencias generadas -----
+node_modules/
+jspm_packages/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# ----- Estado local de IDE / editor -----
+# En .vscode solo se ignora lo local: los ajustes, tareas y arranques
+# sí se comparten con el equipo, por lo que no se excluyen.
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+.history/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ----- Configuración local con posibles secretos -----
+.env
+.env.*
+!.env.example
+!.env.sample
+config.local.*
+secrets.*
+credentials.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.keystore
+# .npmrc y .yarnrc pueden llevar tokens de registro: se mantienen fuera.
+.npmrc
+.yarnrc
+.netrc
+
+# ----- Copias de respaldo del repositorio (deben vivir fuera) -----
+opencode-professional-guide-backup/

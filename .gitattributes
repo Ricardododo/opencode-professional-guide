@@ -1,0 +1,62 @@
+# =====================================================================
+# .gitattributes — opencode-professional-guide
+# Política de finales de línea:
+#   - Todo texto se guarda en LF en el repositorio y se comienza en LF.
+#   - Los scripts que ejecuta Windows se entregan en CRLF (requisito de cmd).
+#   - Los binarios no se convierten y no se muestran como diff de texto.
+# =====================================================================
+
+# Texto global: normaliza a LF al añadir y entrega LF en cualquier SO.
+# Debe ir primero; las reglas concretas de abajo lo sobrescriben.
+* text=auto eol=lf
+
+# ----- Scripts que Windows debe ejecutar con CRLF -----
+*.ps1      text eol=crlf
+*.psm1     text eol=crlf
+*.bat      text eol=crlf
+*.cmd      text eol=crlf
+
+# ----- Binarios: sin conversión de finales de línea, sin diff -----
+# Imágenes
+*.png      binary
+*.jpg      binary
+*.jpeg     binary
+*.gif      binary
+*.bmp      binary
+*.ico      binary
+*.webp     binary
+
+# Documentos y archivadores
+*.pdf      binary
+*.zip      binary
+*.gz       binary
+*.7z       binary
+*.rar      binary
+*.tar      binary
+*.doc      binary
+*.docx     binary
+*.xls      binary
+*.xlsx     binary
+*.ppt      binary
+*.pptx     binary
+
+# Ejecutables y bibliotecas
+*.exe      binary
+*.dll      binary
+*.pdb      binary
+*.so       binary
+*.dylib    binary
+
+# Fuentes tipográficas
+*.woff     binary
+*.woff2    binary
+*.ttf      binary
+*.otf      binary
+*.eot      binary
+
+# Audio y vídeo
+*.mp3      binary
+*.mp4      binary
+*.wav      binary
+*.avi      binary
+*.mov      binary
